@@ -1,0 +1,21 @@
+# Real-Time Chat Application - Git Ignore Files
+
+This project uses comprehensive .gitignore files for both frontend and backend.
+
+## Frontend (.gitignore)
+- Flutter/Dart build artifacts
+- Platform-specific files (iOS, Android, Web, Desktop)
+- IDE configurations
+- Dependencies and packages
+- Generated files
+
+## Server (.gitignore)
+- Node.js dependencies (node_modules)
+- Environment variables (.env files)
+- Logs and debug files
+- Build artifacts
+- IDE configurations
+- OS-specific files
+
+## Root Level
+Keep the root level clean - each subproject manages its own ignored files.
